@@ -36,7 +36,9 @@ This is a sample dataset used to practise a real analyst workflow, not a real co
 3. RFM Analysis: segment table, average customer value, customers per segment, return rate by segment
 
 
-
+![Home](screenshots/home.png)
+![Business Overview](screenshots/Business%20Overview.png)
+![RFM Analysis](screenshots/RFM%20Analysis.png)
 
 
 
