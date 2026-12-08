@@ -37,7 +37,11 @@ This is a sample dataset used to practise a real analyst workflow, not a real co
 
 
 
+![Home](screenshots/home.png)
 
+![Business Overview](screenshots/Business%20Overview.png)
+
+![RFM Analysis](screenshots/RFM%20Analysis.png)
 
 
 
